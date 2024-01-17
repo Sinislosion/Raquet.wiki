@@ -1,4 +1,4 @@
-Index of the Raquet Wiki
+Index of the **Raquet** Wiki
 ***
 * **Home**
 * * [Index](https://github.com/Sinislosion/Raquet/wiki/)
