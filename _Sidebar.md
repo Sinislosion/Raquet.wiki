@@ -1,6 +1,6 @@
 Index of the Raquet Wiki
 ***
 * Home
-* * Index
+ * Index
 * Misc Docs
-* * Palettes
+ * Palettes
