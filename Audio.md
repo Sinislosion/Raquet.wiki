@@ -1,3 +1,5 @@
+**Raquet is still in beta development, and audio is still not fully implemented**<br><br>
+
 Raquet uses `libgme` for its audio, a library that allows you to emulate the sound chips of various game systems (NES, SNES, Genesis, and [more](https://github.com/mcfiredrill/libgme)).<br>
 Specifically, Raquet uses a wrapper written in C99 that interfaces with GME.<br><br>
 
