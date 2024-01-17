@@ -13,8 +13,8 @@ RaquetSound_StartTrack(0, 0);
 ```
 <br>
 That's a basic example. Raquet has a few more functions up its sleeve.<br>
-```c
+`
 int RaquetSound_TrackCount()
-```
+`
 <br>
 Returns the amount of tracks within your file
