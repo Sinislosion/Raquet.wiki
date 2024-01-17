@@ -8,7 +8,6 @@ For example (from the example):
 ```c
 const char* nsfpath = "./assets/2A03_Kevvviiinnn-Superfusion.nsf";
 RaquetSound_LoadAudio(nsfpath);
-RaquetSound_EnableAccuracy(1);
 RaquetSound_StartTrack(0, 0);
 ```
 <br>
