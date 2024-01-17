@@ -1,6 +1,6 @@
 Index of the Raquet Wiki
 ***
-* Home
- * Index
-* Misc Docs
- * Palettes
+* **Home**
+* * [Index](https://github.com/Sinislosion/Raquet/wiki/)
+* **Misc Docs**
+* * [Palette](https://github.com/Sinislosion/Raquet/wiki/palette)
