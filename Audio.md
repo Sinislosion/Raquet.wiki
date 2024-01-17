@@ -2,7 +2,7 @@ Raquet uses `libgme` for its audio, a library that allows you to emulate the sou
 Specifically, Raquet uses a wrapper written in C99 that interfaces with GME.<br><br>
 
 For this example, I'm gonna use the example project in the repo.
-to first play a file, you must load the file into Raquet with `RaquetSound_LoadAudio(char path)`. This will pipe your file into our little wrapper that does stuff. Afterwards, you can just put `RaquetSound_StartTrack(int track, int fadeout)` to start your track within your file, and that's it.
+to first play a file, you must load the file into Raquet with `RaquetSound_LoadAudio(char* path)`. This will pipe your file into our little wrapper that does stuff. Afterwards, you can just put `RaquetSound_StartTrack(int track, int fadeout)` to start your track within your file, and that's it.
 
 For example (from the example):
 ```c
