@@ -13,4 +13,3 @@ RaquetSound_StartTrack(0, 0);
 ```
 <br>
 That's a basic example. Raquet has a few more functions up its sleeve.<br>
-## Cool Audio Functions<br>
