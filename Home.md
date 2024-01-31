@@ -1,1 +1,2 @@
-Welcome to the Raquet Game Engine Wiki! This page should help you get started with utilizing the engine, as well as learn how it works under the hood. Full disclosure: This wiki is a work in progress, along with the engine itself.
+**Disclaimer: This wiki is a _heavy_ work in progress, along with the engine itself.**
+Welcome to the Raquet Game Engine Wiki! This page should help you get started with utilizing the engine, as well as learn how it works under the hood.
