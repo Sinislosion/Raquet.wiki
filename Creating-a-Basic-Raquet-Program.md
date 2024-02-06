@@ -28,7 +28,7 @@ void runthedog()
 }
 ```
 ## Our Favorite Color
-Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function:
+Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function. (For more info on Palettes, see the [enclosed instruction booklet](https://github.com/Sinislosion/Raquet/wiki/Palette))
 ```c
 void runthedog()
 {
