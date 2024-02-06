@@ -45,4 +45,5 @@ void runthedog()
     Raquet_Update();
 }
 ```
-We put our update function at the end of the loop, so that we can draw everything we need before the window gets updated.
+We put our update function at the end of the loop, so that we can draw everything we need before the window gets updated.<br>
+Compiling our program now, should give us a bright blue window! perfect for the senses! :)
