@@ -45,5 +45,6 @@ void runthedog()
     Raquet_Update();
 }
 ```
+![Screenshot_2024-02-06_12-52-42](https://github.com/Sinislosion/Raquet/assets/144758323/96b14cea-6c94-455b-ba50-dd7de8ca9656)
 We put our update function at the end of the loop, so that we can draw everything we need before the window gets updated.<br>
 Compiling our program now, should give us a bright blue window! perfect for the senses! :)
