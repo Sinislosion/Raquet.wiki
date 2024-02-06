@@ -5,3 +5,13 @@ First, we need to include the Raquet Header file
 ```c
 #include <include/Raquet.h>
 ```
+This single header file contains everything that Raquet does and I don't want to hear any complaints about it, because it's easy.<br>
+Anyways, the next step is to create and setup our main function.
+```c
+int main() 
+{
+    Raquet_Main();
+    return 0;
+}
+```
+Congratulations, we have created the program.
