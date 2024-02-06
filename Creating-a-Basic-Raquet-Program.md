@@ -5,7 +5,8 @@ First, we need to include the Raquet Header file
 ```c
 #include <include/Raquet.h>
 ```
-This single header file contains everything that Raquet does and I don't want to hear any complaints about it, because it's easy.<br><br>
+This single header file contains everything that Raquet does and I don't want to hear any complaints about it, because it's easy.
+## The Main Functions
 Anyways, the next step is to create and setup our main function.
 ```c
 int main() 
@@ -26,7 +27,7 @@ void runthedog()
 
 }
 ```
-<br><br>
+## Our Favorite Color
 Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function:
 ```c
 void runthedog()
