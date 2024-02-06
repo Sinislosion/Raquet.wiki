@@ -34,4 +34,15 @@ void runthedog()
      Raquet_Clear(PAL12);
 }
 ```
-Now, at the beginning of each frame, we will clear the screen with a nice vibrant blue :)
+Now, at the beginning of each frame, we will clear the screen with a nice vibrant blue :)<br>
+...<br>
+Just kidding! We need to also tell Raquet to update the window, so let's do that also.
+```c
+void runthedog()
+{
+    Raquet_Clear(PAL12);
+
+    Raquet_Update();
+}
+```
+We put our update function at the end of the loop, so that we can draw everything we need before the window gets updated.
