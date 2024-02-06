@@ -28,7 +28,7 @@ void runthedog()
 }
 ```
 ## Our Favorite Color
-Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function. (For more info on Palettes, see the [enclosed instruction booklet](https://github.com/Sinislosion/Raquet/wiki/Palette))
+Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function. (For more info on Palettes, see the [enclosed instruction booklet](https://github.com/Sinislosion/Raquet/wiki/Palettes))
 ```c
 void runthedog()
 {
@@ -46,6 +46,6 @@ void runthedog()
     Raquet_Update();
 }
 ```
-![Screenshot_2024-02-06_12-52-42](https://github.com/Sinislosion/Raquet/assets/144758323/96b14cea-6c94-455b-ba50-dd7de8ca9656)
+![:)](https://github.com/Sinislosion/Raquet/assets/144758323/96b14cea-6c94-455b-ba50-dd7de8ca9656)
 We put our update function at the end of the loop, so that we can draw everything we need before the window gets updated.<br>
 Compiling our program now, should give us a bright blue window! perfect for the senses! :)
