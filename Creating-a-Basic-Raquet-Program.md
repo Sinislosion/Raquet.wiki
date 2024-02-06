@@ -15,3 +15,23 @@ int main()
 }
 ```
 Congratulations, we have created the program. From here, we need to setup our creation and loop functions that Raquet uses. In your code, before your main function, define the following 2 functions: `void createthedog()` and `void runthedog()`. As their names suggest, `createthedog` will be run once, at the beginning of our program, while `runthedog` will be the constant looping code.
+```c
+void createthedog()
+{
+
+}
+
+void runthedog()
+{
+
+}
+```
+<br><br>
+Now, let's do something simple. We need to be able to clear the screen before and after we draw to it, otherwise our graphics will stack on top of eachother and it'll look really messy. For demonstration purposes, we'll clear the screen with a nice blue, specifically PAL12. We'll put it at the beginning of our `runthedog` function:
+```c
+void runthedog()
+{
+     Raquet_Clear(PAL12);
+}
+```
+Now, at the beginning of each frame, we will clear the screen with a nice vibrant blue :)
