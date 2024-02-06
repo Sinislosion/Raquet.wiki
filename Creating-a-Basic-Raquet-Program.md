@@ -5,7 +5,7 @@ First, we need to include the Raquet Header file
 ```c
 #include <include/Raquet.h>
 ```
-This single header file contains everything that Raquet does and I don't want to hear any complaints about it, because it's easy.<br>
+This single header file contains everything that Raquet does and I don't want to hear any complaints about it, because it's easy.<br><br>
 Anyways, the next step is to create and setup our main function.
 ```c
 int main() 
@@ -14,4 +14,4 @@ int main()
     return 0;
 }
 ```
-Congratulations, we have created the program.
+Congratulations, we have created the program. From here, we need to setup our creation and loop functions that Raquet uses. In your code, before your main function, define the following 2 functions: `void createthedog()` and `void runthedog()`. As their names suggest, `createthedog` will be run once, at the beginning of our program, while `runthedog` will be the constant looping code.
