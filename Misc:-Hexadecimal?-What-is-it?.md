@@ -23,11 +23,12 @@ Hexadecimal notation is essentially an easier way to write binary numbers. In co
 A bit is an array of bytes. A byte is just either a 1 or a 0. We read a binary bit's value from right to left, aka the least significant bit to the highest significant bit. Each bit is a power of 2, starting at 0 and going on until we reach the most significant bit. 
 It can be hard to exactly describe, but let's take a look at a binary number, and compare its value with the equivilant hex number, and the base 10 number.
 ```
+Binary:
 0   0   0   0   0   0   0   0
-```
-```
+
+Hex:
 0x00
-```
-```
+
+Decimal:
 0
 ```
