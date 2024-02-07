@@ -32,3 +32,15 @@ Hex:
 Decimal:
 0
 ```
+Let's make the number 5 in binary/hex!
+```
+Binary:
+0   0   0   0   0   1   0   1
+
+Hex:
+0x05
+
+Decimal:
+5
+```
+Okay, so what happened here?
