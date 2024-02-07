@@ -1,4 +1,4 @@
 # Welcome To Raquet Worl!!
 ## Disclaimer: This wiki is a _heavy_ work in progress, along with the engine itself.<br><br>
 Welcome to the Raquet Game Engine Wiki! This page should help you get started with utilizing the engine, as well as learn how it works under the hood.<br><br>To get started, see [Creating a Basic Raquet Program](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program), or if there's a tutorial you want, that isn't here, feel free to send in an "Issue" describing your recommendation.<br><br>
-We also recommend that you have at least a basic understanding of C (mainly arrays, types, and a little knowledge on how directories/folders work). If you need to learn, or just catch up, we recommend [learn-c.org](https://www.learn-c.org//).
+We also recommend that you have at least a basic understanding of C (mainly arrays, types, and a little knowledge on how directories/folders work). If you need to learn, or just catch up, we recommend [learn-c.org](https://www.learn-c.org/).
