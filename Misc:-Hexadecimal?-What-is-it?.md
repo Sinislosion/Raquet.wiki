@@ -32,15 +32,17 @@ Hex:
 Decimal:
 0
 ```
-Let's make the number 5 in binary/hex!
+Let's make the number 96 in binary/hex!
 ```
 Binary:
-0   0   0   0   0   1   0   1
+0   1   1   0   0   0   0   0
 
 Hex:
-0x05
+0x60
 
 Decimal:
-5
+96
 ```
-Okay, so what happened here?
+Okay, so what happened here?<br>
+Well, lets take a look at that binary number.
+`0   1   1   0   0   0   0   0`
