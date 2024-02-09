@@ -11,5 +11,6 @@ For example:
 // Second 2 hex digits are Green
 // Third 2 hex digits are Blue
 // Fourth 2 hex digits are Alpha
-const Palette MY_PAL20 = {0x00FFFF80}
+const Palette MY_PAL20 = {0x00FFFF80};
 ```
+And you will be able to address it like the built-in palette
