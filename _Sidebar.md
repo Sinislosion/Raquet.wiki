@@ -9,6 +9,14 @@
 * * [What The Hell is a .PPF?](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#what-the-hell-is-a-ppf)
 * * [How Do I Make a .PFF?](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#how-do-i-make-a-ppf)
 * * [The .PPF Specification](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#the-ppf-specification)<br><br>
+* [**Drawing Sprites**](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites)
+* * [Introduction](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#introduction)
+* * [Loading .PPF Banks](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-ppf-banks)
+* * [Creating Palettes](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#creating-palettes)
+* * [Loading CHRs from Banks](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-chrs-from-banks)
+* * * [Loading Single Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-single-tile-sprites)
+* * * [Loading Multi-Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-multi-tile-sprites)
+* * [Drawing Sprites to the Screen](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#drawing-sprites-to-the-screen)
 
 ***
 ![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
