@@ -19,8 +19,13 @@
 * * [Drawing Sprites to the Screen](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#drawing-sprites-to-the-screen)
 ***
 ## Misc
-* [Palettes](https://github.com/Sinislosion/Raquet/wiki/Palettes)
-* * [Modifying the Palette](https://github.com/Sinislosion/Raquet/wiki/Palettes#modifying-the-palette)
+* [**Palettes**](https://github.com/Sinislosion/Raquet/wiki/Palettes)
+* * [Modifying the Palette](https://github.com/Sinislosion/Raquet/wiki/Palettes#modifying-the-palette)<br><br>
+* [**Internal Settings**](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings)
+* * [Modifying the Window Title](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#modifying-the-window-title)
+* * [Modifying the Window Resolution](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#modifying-the-window-resolution)
+* * [Modifying the Window Scale](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#modifying-the-window-scale)
+* * [Allowing Fullscreen](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#allowing-fullscreen)
 ***
 ![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
 Remember to !!!
