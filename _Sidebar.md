@@ -1,7 +1,7 @@
-> [Index](https://github.com/Sinislosion/Raquet/wiki/)
-> [Creating a Basic Raquet Program](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)
-> > [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)
-> > [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)
-> > [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)
-![Sinny](https://jessieproductions.neocities.org/sinydance.gif)
+> [Index](https://github.com/Sinislosion/Raquet/wiki/)<br>
+> [Creating a Basic Raquet Program](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)<br>
+> > [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)<br>
+> > [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)<br>
+> > [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)<br>
+![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
 Remember to !!!
