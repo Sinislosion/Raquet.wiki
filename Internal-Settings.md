@@ -21,7 +21,7 @@ We can change this to anything we desire. For example: setting it to the NES res
 #define SCREEN_WIDTH	      256
 #define SCREEN_HEIGHT	      240
 ```
-## Modifying the Window's Scale
+## Modifying the Window Scale
 The Raquet Game Engine automatically scales the window by 3 times its resolution by default. If your resolution will be lower or higher than the default resolution, or if you just want to modify the scale, you can change it.
 ```c
 #define SCREEN_SCALE	      3
