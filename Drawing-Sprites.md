@@ -1,6 +1,6 @@
 # Introduction
 The Raquet graphical system is a bit quirky, not like other game engines, asinine if you will. Raquet's native image format is the .PPF, which is based on the NES CHR file format, and can be created with the (unstable) [PPF Sprite Editor](https://sinislosion.github.io/PPF-Sprite-Editor/) tool.<br><br>The .PPF file format holds an array of 8x8 tiles each with 3 colors, + transparency. To load them into Raquet, you'll need to load the bank, create a tile, and then arrange your sprite with the tiles you need.
-# Loading .PPF banks
+# Loading .PPF Banks
 To load a sprite, you must first load a .PPF bank into memory. Typically, we call our main .PPF file "main.ppf", but you can really name it whatever you want. To load a .PPF into memory, we first need to create a PPF_Bank to store this data, usually named with the `ppf_` prefix.
 ```c
 // PPF Banks
