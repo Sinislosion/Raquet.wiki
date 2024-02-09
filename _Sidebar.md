@@ -27,5 +27,5 @@
 * * [Modifying the Window Scale](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#modifying-the-window-scale)
 * * [Allowing Fullscreen](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#allowing-fullscreen)
 ***
-![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
+![a2218ce6-8f78-4b8e-bd3b-3dc15cf4e3c6](https://github.com/Sinislosion/Raquet/assets/71605138/4995bfb1-b05c-42af-b125-943ab8bbf220)<br>
 Remember to !!!
