@@ -1,4 +1,4 @@
-* [**Index**](https://github.com/Sinislosion/Raquet/wiki/)<br><br>
+## Index
 * [**Creating a Basic Raquet Program**](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)
 * * [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)
 * * [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)
@@ -17,7 +17,10 @@
 * * * [Loading Single Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-single-tile-sprites)
 * * * [Loading Multi-Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-multi-tile-sprites)
 * * [Drawing Sprites to the Screen](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#drawing-sprites-to-the-screen)
-
+***
+## Misc
+* [Palettes](https://github.com/Sinislosion/Raquet/wiki/Palettes)
+* * [Modifying the Palette](https://github.com/Sinislosion/Raquet/wiki/Palettes#modifying-the-palette)
 ***
 ![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
 Remember to !!!
