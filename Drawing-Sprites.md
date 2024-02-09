@@ -73,12 +73,14 @@ PlaceCHR(chr_placeface, 0, 0);
 ```
 This will place the CHR we input, in the exact x and y coordinates, onto the screen. In this case, being the top left. We can also use the function `PlaceCHR_ext()` to get more control over how the sprite is displayed
 ```c
+// Origin X and Y
+Raquet_Point point_placeface = { 8, 8 };
 // SYNTAX:
 // CHR DATA, X, Y, WIDTH, HEIGHT, ANGLE, ORIGIN, FLIP
-PlaceCHR_ext(chr_placeface, 0, 0, 16, 16, 45, NULL, SDL_FLIP_NONE);
+PlaceCHR_ext(chr_placeface, 0, 0, 16, 16, 45, point_placeface, SDL_FLIP_NONE);
 ```
 The first 2 extra variables here determine the exact width and height, in pixels, of the sprite drawn on screen. We then have the rotation of the sprite, a Raquet_Point that contains the origin of the sprite to be rotated around, and an SDL flip value.<br>
-In this specific case, the sprite will be drawn as a 16x16 image, rotated 45 degress rather than its original size of 8x8.
+In this specific case, the sprite will be drawn as a 16x16 image, rotated 45 degress around its center.
 
 # Unloading Sprites from Memory
 When we're done with our CHR, we can destroy it using `DestroyCHR()`
