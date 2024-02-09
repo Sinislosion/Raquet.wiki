@@ -8,7 +8,7 @@
 * [**Creating Sprites**](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#creating-sprites)
 * * [What The Hell is a .PPF?](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#what-the-hell-is-a-ppf)
 * * [How Do I Make a .PFF?](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#how-do-i-make-a-ppf)
-* * [**The .PPF Specification**](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#the-ppf-specification)<br><br>
+* * [The .PPF Specification](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#the-ppf-specification)<br><br>
 
 ***
 ![Sinny](https://jessieproductions.neocities.org/sinydance.gif)<br>
