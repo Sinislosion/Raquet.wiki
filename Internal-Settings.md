@@ -10,7 +10,7 @@ Let's change it to `B-TRON`
 #define WINDOW_TITLE        "B-TRON"
 ```
 swag.
-## Modifying thw Window Resolution
+## Modifying the Window Resolution
 By default, Raquet is in a weird 16:9 low quality resolution.
 ```c
 #define SCREEN_WIDTH	      480
