@@ -17,6 +17,7 @@
 * * * [Loading Single Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-single-tile-sprites)
 * * * [Loading Multi-Tile Sprites](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#loading-multi-tile-sprites)
 * * [Drawing Sprites to the Screen](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#drawing-sprites-to-the-screen)
+* * [Unloading Sprites from Memory](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#unloading-sprites-from-memory)
 ***
 ## Misc
 * [**Palettes**](https://github.com/Sinislosion/Raquet/wiki/Palettes)
