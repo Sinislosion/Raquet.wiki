@@ -1,6 +1,6 @@
 # Audio, How?
 In Raquet, you can load and play WAV files from disk very easily.
-## In 3 steps
+## In 3 Steps
 First, you need to load a WAV file into memory with `Raquet_LoadWAV()`, using the Raquet_WAV type.<br>
 For example:
 ```c
