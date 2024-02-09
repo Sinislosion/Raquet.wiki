@@ -62,8 +62,8 @@ Then, we can use the `LoadCHRMult()` function, to load our sprite.
 chr_raquetlogo_R = LoadCHRMult(ppf_main, arr_raquetlogo_R, 1, 2, pal_logo);
 ```
 The syntax here is fairly similar to the single-tile function, but with 3 additional variables we need to pass.<br>
-Our first variable is the same as our single-tile function, but the second requires us to pass the array of indexes instead of one single index. The third and fourth variables are just the width of the sprite in tiles, and the height of the sprite in tiles. This specific sprite is one CHR wide, and 2 CHRs tall, so the values passed are `1, 2`. Our last variable is the same as the last variable passed in our single-tile function, being the palette array.<br>
-
+Our first variable is the same as our single-tile function, but the second requires us to pass the array of indexes instead of one single index. The third and fourth variables are just the width of the sprite in tiles, and the height of the sprite in tiles. This specific sprite is one CHR wide, and 2 CHRs tall, so the values passed are `1, 2`. Our last variable is the same as the last variable passed in our single-tile function, being the palette array.<br><br>
+If you want a transparent 8x8 tile in your array, you can pass `-1` and it will be loaded as a blank tile.
 # Drawing Sprites to the Screen
 Once we've successfully loaded our sprite into memory, we can draw it to the screen with a simple `PlaceCHR()`.
 ```c
