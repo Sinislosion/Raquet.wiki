@@ -1,8 +1,10 @@
 ## Index
-* [**Creating a Basic Raquet Program**](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)
-* * [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)
-* * [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)
-* * [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)<br><br>
+<details>
+<summary>[**Creating a Basic Raquet Program**](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)</summary><br>
+* [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)
+* [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)
+* [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)<br><br>
+</details>
 * [**Audio, How?**](https://github.com/Sinislosion/Raquet/wiki/Audio,-How%3F)
 * * [In 3 Steps](https://github.com/Sinislosion/Raquet/wiki/Audio,-How%3F#in-3-steps)<br><br>
 * [**Creating Sprites**](https://github.com/Sinislosion/Raquet/wiki/Creating-Sprites#creating-sprites)
