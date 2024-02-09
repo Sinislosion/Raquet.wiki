@@ -13,4 +13,4 @@ For example:
 // Fourth 2 hex digits are Alpha
 const Palette MY_PAL20 = {0x00FFFF80};
 ```
-And you will be able to address it like the built-in palette
+And you will be able to address it like the built-in palette.
