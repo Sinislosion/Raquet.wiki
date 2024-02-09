@@ -79,3 +79,9 @@ PlaceCHR_ext(chr_placeface, 0, 0, 16, 16, 45, NULL, SDL_FLIP_NONE);
 ```
 The first 2 extra variables here determine the exact width and height, in pixels, of the sprite drawn on screen. We then have the rotation of the sprite, a Raquet_Point that contains the origin of the sprite to be rotated around, and an SDL flip value.<br>
 In this specific case, the sprite will be drawn as a 16x16 image, rotated 45 degress rather than its original size of 8x8.
+
+# Unloading Sprites from Memory
+When we're done with our CHR, we can destroy it using `DestroyCHR()`
+```c
+DestroyCHR(chr_placeface)
+```
