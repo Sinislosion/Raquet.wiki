@@ -27,9 +27,10 @@
 * * [Modifying the Window Scale](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#modifying-the-window-scale)
 * * [Allowing Fullscreen](https://github.com/Sinislosion/Raquet/wiki/Internal-Settings#allowing-fullscreen)
 ***
-## Functions
+## Misc Functions and Types
 * [**sign()**](https://github.com/Sinislosion/Raquet/wiki/sign())
 * [**Raquet_DrawRectangle()**](https://github.com/Sinislosion/Raquet/wiki/Raquet_DrawRectangle())
+* [**Raquet_SizeofCHR()](https://github.com/Sinislosion/Raquet/wiki/Raquet_SizeofCHR())
 ***
 ![a2218ce6-8f78-4b8e-bd3b-3dc15cf4e3c6](https://github.com/Sinislosion/Raquet/assets/71605138/4995bfb1-b05c-42af-b125-943ab8bbf220)<br>
 Remember to !!!
