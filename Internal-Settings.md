@@ -10,3 +10,14 @@ Let's change it to `B-TRON`
 #define WINDOW_TITLE        "B-TRON"
 ```
 swag.
+## Modifying the window resolution
+By default, Raquet is in a weird 16:9 low quality resolution.
+```c
+#define SCREEN_WIDTH	      480
+#define SCREEN_HEIGHT	      270
+```
+We can change this to anything we desire. For example: setting it to the NES resolution (256 x 240) would be:
+```c
+#define SCREEN_WIDTH	      256
+#define SCREEN_HEIGHT	      240
+```
