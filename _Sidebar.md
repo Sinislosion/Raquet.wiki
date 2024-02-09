@@ -1,6 +1,6 @@
 ## Index
 <details>
-<summary>[**Creating a Basic Raquet Program**](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)</summary><br>
+<summary>Creating a Basic Raquet Program</summary><br>
 [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)
 [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)
 [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)<br><br>
