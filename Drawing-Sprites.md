@@ -13,7 +13,7 @@ LoadPPFBank(&ppf_main, "./assets/main.ppf");
 It's important to note that without the `./`, our code would have the risk of segfaulting due to the application trying to find the assets in the directory you ran the program for. (This can occur when running from a command prompt, and probably in other scenarios, so this is good practice even if you're only running the program within its own directory).
 <br>
 
-# Creating our Palettes
+# Creating Palettes
 The palette data is hard-coded into Raquet, and can be modified within the `Raquet.h` file if you don't like our colors. Palettes are stored from 00-3F, and are addressed with the named `PAL` followed by their accessed number. (e.g `PAL01` or `PAL2F`). To create a palette, we must create an array of 3 values to hold its data.
 ```c
 // Palettes
