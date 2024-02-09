@@ -29,6 +29,7 @@ The Raquet Game Engine automatically scales the window by 3 times its resolution
 For example: Changing it to 2 times the resolution:
 ```c
 #define SCREEN_SCALE	      2
+```
 ## Allowing Fullscreen
 This define allows us to use the F11 key to toggle fullscreen. 
 ```c
