@@ -1,6 +1,6 @@
-1. [Index](https://github.com/Sinislosion/Raquet/wiki/)<br>
-2. [Creating a Basic Raquet Program](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)
-1. 1. [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)<br>
+* [Index](https://github.com/Sinislosion/Raquet/wiki/)<br>
+* [Creating a Basic Raquet Program](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program)
+* * [Basic Setup](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#basic-setup)<br>
 * * [The Main Functions](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#the-main-functions)<br>
 * * [Our Favorite Color](https://github.com/Sinislosion/Raquet/wiki/Creating-a-Basic-Raquet-Program#our-favorite-color)<br>
 * [Audio, How?](https://github.com/Sinislosion/Raquet/wiki/Audio,-How%3F)
