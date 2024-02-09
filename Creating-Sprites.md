@@ -7,6 +7,7 @@ You can create a .PPF file by either using a .CHR editor, and then adding the he
 ![Screenshot 2024-02-09 8 14 08 AM](https://github.com/Sinislosion/Raquet/assets/71605138/8964d06e-1993-477d-8493-537db7a0c7e6)<br>
 These little guys are funny, I like them.
 ## The .PPF Specification
+**This section is more for if you're writing your own interpreter or renderer for the .PPF format**<br><br>
 The .PPF V1.0 Specification is very simple.<br>
 Firstly, the Header is just an ASCII "PPFv" followed by hex numbers representing the version. Currently, the only .PPF version is `01 00 00 00`<br><br>
 The format is stored with 2 bits per pixel, with 16 bytes allocated for each 8x8 tile. The first 8 bits is for Transparency and Palette 1, and the second 8 bits is for Palette 2 and Palette 3, which only gets drawn if both bits are set to 1.<br>
