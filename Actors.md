@@ -47,3 +47,16 @@ typedef struct Actor
 `angle` is the angle of the actor's sprite, rotated around its origin.<br>
 `flip` contains an [SDL_RendererFlip](https://wiki.libsdl.org/SDL2/SDL_RendererFlip) value that controls how the sprite is flipped.<br>
 `bbox` is the bounding box of our actor (contains an x, y, width, and height. x and y are always from the top left of the CRH, not the origin).
+## Modifying values of an Actor
+If I wanted to modify the x value of an Actor, I could do it like so:
+```c
+act_placeface->x = 5;
+```
+For actors, we use `->` instead of `.` because it's a pointer (haha get it?). But when accessing the values that contain values (e.g. the bounding box) we would do it like so:
+```c
+act_placeface->bbox.x1 = 2;
+act_placeface->bbox.y2 = 2;
+act_placeface->bbox.width = 4;
+act_placeface->bbox.height = 4;
+```
+Confusing? probably.
