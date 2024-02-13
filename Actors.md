@@ -45,5 +45,5 @@ typedef struct Actor
 `width` is how wide the actor is drawn onto the screen.<br>
 `height` is how tall the actor is drawn onto the screen.<br>
 `angle` is the angle of the actor's sprite, rotated around its origin.<br>
-`flip` contains an SDL_RendererFlip value that controls how the sprite is flipped.<br>
+`flip` contains an [SDL_RendererFlip](https://wiki.libsdl.org/SDL2/SDL_RendererFlip) value that controls how the sprite is flipped.<br>
 `bbox` is the bounding box of our actor (contains an x, y, width, and height. x and y are always from the top left of the CRH, not the origin).
