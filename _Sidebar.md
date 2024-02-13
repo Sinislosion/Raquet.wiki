@@ -19,11 +19,11 @@
 * * [Drawing Sprites to the Screen](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#drawing-sprites-to-the-screen)
 * * [Unloading Sprites from Memory](https://github.com/Sinislosion/Raquet/wiki/Drawing-Sprites#unloading-sprites-from-memory)
 * [**Actors**](https://github.com/Sinislosion/Raquet/wiki/Actors)
-* * [**Creating an Actor**](https://github.com/Sinislosion/Raquet/wiki/Actors#creating-an-actor)
-* * [**Drawing an Actor**](https://github.com/Sinislosion/Raquet/wiki/Actors#drawing-an-actor)
-* * [**Values of an Actor**](https://github.com/Sinislosion/Raquet/wiki/Actors#values-of-an-actor)
-* * [**Modifying Values of an Actor**](https://github.com/Sinislosion/Raquet/wiki/Actors#modifying-values-of-an-actor)
-* * [**Unloading an Actor from Memory**](https://github.com/Sinislosion/Raquet/wiki/Actors#unloading-an-actor-from-memory)
+* * [Creating an Actor](https://github.com/Sinislosion/Raquet/wiki/Actors#creating-an-actor)
+* * [Drawing an Actor](https://github.com/Sinislosion/Raquet/wiki/Actors#drawing-an-actor)
+* * [Values of an Actor](https://github.com/Sinislosion/Raquet/wiki/Actors#values-of-an-actor)
+* * [Modifying Values of an Actor](https://github.com/Sinislosion/Raquet/wiki/Actors#modifying-values-of-an-actor)
+* * [Unloading an Actor from Memory](https://github.com/Sinislosion/Raquet/wiki/Actors#unloading-an-actor-from-memory)
 ***
 ## Misc
 * [**Palettes**](https://github.com/Sinislosion/Raquet/wiki/Palettes)
