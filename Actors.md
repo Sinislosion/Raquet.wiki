@@ -60,3 +60,9 @@ act_placeface->bbox.width = 4;
 act_placeface->bbox.height = 4;
 ```
 Confusing? probably.
+## Unloading an Actor from Memory
+To unload an actor from memory when we're done with one, we just need to call `Raquet_DestroyActor()` like so:
+```c
+Raquet_DestroyActor(act_placeface);
+```
+Sadly, there are no explosions (yet).
