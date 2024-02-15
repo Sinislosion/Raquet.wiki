@@ -15,4 +15,6 @@ After we're done with an audio file, we can unload it from memory with `Raquet_F
 ```c
 Raquet_FreeSound(snd_placeface);
 ```
-That's all there is to it!
+That's all there is to it!<br>
+## Supported Formats
+Supported audio formats depend on the version of `SDL_Mixer` you are using. Check what audio formats you can load by messing around and attempting to load anything. Load a png file even, see what happens.
